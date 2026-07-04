@@ -1,0 +1,174 @@
+```html
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>CORAÇÃO</title>
+
+<style>
+
+body{
+    background-color: black;
+    color: purple;
+    font-family: Arial, sans-serif;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    height: 100vh;
+    margin: 0;
+}
+
+.container{
+    text-align: center;
+    width: 80%;
+    max-width: 900px;
+}
+
+h1{
+    font-size: 50px;
+    letter-spacing: 5px;
+}
+
+input{
+    background-color: black;
+    color: purple;
+
+    border: 2px solid purple;
+
+    padding: 10px;
+    width: 300px;
+
+    font-size: 18px;
+    text-align: center;
+}
+
+button{
+    background-color: purple;
+    color: black;
+
+    border: none;
+
+    padding: 10px 20px;
+    margin-top: 10px;
+
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#resposta{
+    margin-top: 30px;
+
+    font-size: 20px;
+    line-height: 1.7;
+
+    white-space: pre-line;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>CORAÇÃO</h1>
+
+    <input
+    type="text"
+    id="entrada"
+    placeholder="..........."
+    >
+
+    <br>
+
+    <button onclick="verificar()">
+        Enviar
+    </button>
+
+    <div id="resposta"></div>
+
+</div>
+
+<script>
+
+function verificar(){
+
+    let texto =
+    document
+    .getElementById("entrada")
+    .value
+    .toLowerCase();
+
+    let resposta =
+    document
+    .getElementById("resposta");
+
+
+
+    if(texto === "finis coronat opus"){
+
+        resposta.innerHTML = `
+
+Onde o maior império foi formado no passado, algo surgiu.
+
+Hoje, de seu resíduo, restaram apenas florestas e paisagens afastadas do continente.
+
+O epílogo do paranormal acontecerá quando os quatro cavaleiros do apocalipse se reunirem e os corretores forem feitos de oferenda para aquilo que comanda a existência.
+
+`;
+
+    }
+
+
+
+    else if(texto === "cordis"){
+
+        resposta.innerHTML = `
+
+Isolado do mundo, vivenciando vidas distintas, observando suas existências e atuando em suas escolhas.
+
+Predecessor de existências antigas, observador de fatos e acontecimentos marcantes, resíduo de uma falha e criador de uma nova realidade.
+
+`;
+
+    }
+
+
+
+    else if(texto === "7"){
+
+        resposta.innerHTML = `
+
+Vukl ihahsohz mvyht ayhchkhz l cpkhz wlykpkhz, bth mhsoh wlythuljlb.
+
+Kphual kv thy, bth ybwabyh zbynpb uvz jébz.
+
+L lb wbz-tl zviyl h hylph kv thy l cp klzjly kv jéb bth ilzah xbl apuoh zlal vsovz l klg iyhçvz;
+
+l zviyl zlbz iyhçvz, klg kphklthz, l zviyl zlbz vsovz, bt uvtl kl ishzmêtph.
+
+`;
+
+    }
+
+
+
+    else{
+
+        resposta.innerHTML =
+        "> comando desconhecido.";
+
+    }
+
+}
+
+</script>
+
+</body>
+</html>
+```
